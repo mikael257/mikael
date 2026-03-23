@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>Meu Portfólio | Mikael Victor</title>
+   <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="cabecalho">
+        <div class="container">
+            <div class="barra-navegacao">
+                <div class="logo">
+                    <a href="#">Mikael.dev</a>
+                </div>
+                <button class="menu-hamburguer" id="botaoMenu" aria-label="Menu">☰</button>
+                <ul class="links-nav" id="menuNav">
+                    <li><a data-aba="sobre" class="link-nav ativo">Sobre mim</a></li>
+                    <li><a data-aba="formacao" class="link-nav">Formação</a></li>
+                    <li><a data-aba="portfolio" class="link-nav">Portfólio</a></li>
+                    <li><a data-aba="contato" class="link-nav">Contato</a></li>
+                    <li><button class="botao-tema" id="botaoAlternarTema" aria-label="Alternar tema">🌙</button></li>
+                </ul>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+        <!-- ABA SOBRE MIM -->
+        <div id="aba-sobre" class="conteudo-aba ativa">
+            <h2 class="titulo-secao">Sobre mim</h2>
+            <div class="conteudo-sobre">
+                <div class="texto-sobre">
+                    <p>Olá! Meu nome é <strong>Mikael Victor de Oliveira Gomes</strong>, sou estudante de Engenharia de Software e apaixonado por tecnologia. Estou em busca de oportunidades para aplicar meus conhecimentos e crescer profissionalmente na área de desenvolvimento.</p>
+                    <p>Sou uma pessoa dedicada, curiosa e sempre em busca de novos aprendizados. Gosto de resolver problemas e criar soluções que possam impactar positivamente a vida das pessoas.</p>
+                    <p><strong>Meus hobbies e interesses:</strong></p>
+                    <div class="lista-hobbies">
+                        <span class="badge-hobby">💻 Programação</span>
+                        <span class="badge-hobby">🎮 Jogos</span>
+                        <span class="badge-hobby">📚 Leitura</span>
+                        <span class="badge-hobby">🎵 Música</span>
+                        <span class="badge-hobby">🏋️‍♂️ Academia</span>
+                        <span class="badge-hobby">🎬 Séries e Filmes</span>
+                    </div>
+                    <p>Estou sempre aberto a novas conexões e oportunidades. Vamos construir algo incrível juntos!</p>
+                </div>
+                <div class="avatar">
+                    <div class="avatar-icone">
+                        👨‍💻
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ABA FORMAÇÃO -->
+        <div id="aba-formacao" class="conteudo-aba">
+            <h2 class="titulo-secao">Formação Acadêmica</h2>
+            <div class="grade-cards">
+                <div class="card">
+                    <h3>🎓 Bacharelado em Engenharia de Software</h3>
+                    <p><strong>UNINTER - Centro Universitário Internacional</strong> | 2024 - 2026 (cursando)</p>
+                    <p>Principais disciplinas: Desenvolvimento Web, Banco de Dados, Estrutura de Dados, Engenharia de Software, Algoritmos, Programação Orientada a Objetos.</p>
+                </div>
+                <div class="card">
+                    <h3>📜 Ensino Médio</h3>
+                    <p><strong>Escola Integrada Josélia Almeida Ramos</strong> | 2018 - 2020</p>
+                    <p>Ensino Médio completo com ênfase em formação geral e preparação para o mercado de trabalho.</p>
+                </div>
+                <div class="card">
+                    <h3>🌎 Idiomas</h3>
+                    <p>🇧🇷 Português (nativo)</p>
+                    <p>🇺🇸 Inglês - Nível básico/intermediário (em desenvolvimento)</p>
+                </div>
+                <div class="card">
+                    <h3>📚 Cursos em Andamento</h3>
+                    <p>• Desenvolvimento Web Completo (HTML, CSS, JavaScript)</p>
+                    <p>• Lógica de Programação com JavaScript</p>
+                    <p>• Banco de Dados SQL</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- ABA PORTFÓLIO -->
+        <div id="aba-portfolio" class="conteudo-aba">
+            <h2 class="titulo-secao">Portfólio</h2>
+            <div class="grade-cards">
+                <div class="card">
+                    <h3>🚧 Em desenvolvimento</h3>
+                    <p>Atualmente estou estudando e desenvolvendo meus primeiros projetos. Em breve novos trabalhos serão adicionados aqui!</p>
+                    <a href="#" class="botao-portfolio" target="_blank">Em breve →</a>
+                </div>
+                <div class="card">
+                    <h3>📱 Portfólio Pessoal</h3>
+                    <p>Este próprio site que você está acessando é um dos meus primeiros projetos, desenvolvido com HTML, CSS e JavaScript puro.</p>
+                    <a href="#" class="botao-portfolio" target="_blank">Ver projeto →</a>
+                </div>
+                <div class="card">
+                    <h3>🔧 Projetos Acadêmicos</h3>
+                    <p>Projetos desenvolvidos durante a faculdade, incluindo trabalhos de algoritmos, estrutura de dados e desenvolvimento web.</p>
+                    <a href="#" class="botao-portfolio" target="_blank">Em breve →</a>
+                </div>
+                <div class="card">
+                    <h3>💡 Desafios de Programação</h3>
+                    <p>Resolução de desafios de lógica e algoritmos para aprimorar minhas habilidades como desenvolvedor.</p>
+                    <a href="#" class="botao-portfolio" target="_blank">Em breve →</a>
+                </div>
+            </div>
+            <p style="margin-top: 1rem; color: var(--texto-secundario);">* Como ainda estou no início da minha jornada, estes são projetos em desenvolvimento. Em breve mais novidades!</p>
+        </div>
+
+        <!-- ABA CONTATO -->
+        <div id="aba-contato" class="conteudo-aba">
+            <h2 class="titulo-secao">Contato</h2>
+            <div class="formulario-contato">
+                <form id="formularioContato">
+                    <div class="grupo-formulario">
+                        <label for="campoNome">Nome completo *</label>
+                        <input type="text" id="campoNome" name="nome" placeholder="Seu nome">
+                        <div class="mensagem-erro" id="erroNome">Nome é obrigatório.</div>
+                    </div>
+                    <div class="grupo-formulario">
+                        <label for="campoEmail">E-mail *</label>
+                        <input type="email" id="campoEmail" name="email" placeholder="exemplo@dominio.com">
+                        <div class="mensagem-erro" id="erroEmail">Informe um e-mail válido (ex: usuario@dominio.com).</div>
+                    </div>
+                    <div class="grupo-formulario">
+                        <label for="campoMensagem">Mensagem *</label>
+                        <textarea id="campoMensagem" name="mensagem" rows="4" placeholder="Escreva sua mensagem..."></textarea>
+                        <div class="mensagem-erro" id="erroMensagem">A mensagem não pode estar vazia.</div>
+                    </div>
+                    <button type="submit" class="botao-enviar">Enviar mensagem</button>
+                </form>
+            </div>
+        </div>
+    </main>
+
+    <footer class="rodape">
+        <p>&copy; 2025 Mikael Victor de Oliveira Gomes - Portfólio Acadêmico. Todos os direitos reservados.</p>
+        <p>Engenharia de Software - UNINTER | Desenvolvido com HTML, CSS e JavaScript puro</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
